@@ -72,10 +72,10 @@ https://github.com/ReinhardLenz/compass-belt-seeeduino-XIAO/blob/reliable_setup_
 
 [![Demo video](https://img.youtube.com/vi/urYNUAdMZ-0/0.jpg)](https://www.youtube.com/watch?v=urYNUAdMZ-0)
 
-## **Photo of breadboard**
+## **Photo of test arrangement**
 note, that in the photo  there are no motors but LED's instead, these are better for testing. 
 
-![Diagram](images/04_breadboard_LED.jpg)
+![Diagram](images/test_setup.jpg)
 
 
 ## **Photo of compass belt**
