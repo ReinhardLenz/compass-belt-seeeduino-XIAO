@@ -1,5 +1,7 @@
 # Compass Belt (Seeeduino XIAO + MCP23S17)
 
+At the moment, I am in the process of redesigning the compass belt so that components are monunted on a PCB. So this README is a mixture of the older design with a manual soldered wiring of the box and newer PCB based design.
+
 ![Diagram](images/01_eksynyt_nainen.png)
 
 
@@ -73,7 +75,7 @@ https://github.com/ReinhardLenz/compass-belt-seeeduino-XIAO/blob/reliable_setup_
 [![Demo video](https://img.youtube.com/vi/urYNUAdMZ-0/0.jpg)](https://www.youtube.com/watch?v=urYNUAdMZ-0)
 
 ## **Photo of test arrangement**
-note, that in the photo  there are no motors but LED's instead, these are better for testing. 
+At the moment, I am in the process of redesigning the compass belt so that components are monunted on a PCB.  I don't have designed a compatible box yet for this.
 
 ![Diagram](images/test_setup.jpg)
 
