@@ -64,7 +64,7 @@ https://app.cirkitdesigner.com/project/9b29e565-3164-40a9-9c1e-fdfed5ba1000
 
 ## **Gerber file PCB production**
 
-https://github.com/ReinhardLenz/compass-belt-seeeduino-XIAO/blob/reliable_setup_PCB/images/Gerber_Compass-belt-control-Rev1.zip
+https://github.com/ReinhardLenz/compass-belt-seeeduino-XIAO/blob/reliable_setup_PCB/images/Gerber_Compass-belt-control-Rev2.zip
 
 
 
