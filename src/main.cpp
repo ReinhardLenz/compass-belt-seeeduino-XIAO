@@ -171,6 +171,9 @@ void setup() {
   analogReference(AR_DEFAULT);   // 3.3V ref (VDDANA)
   pinMode(A2, INPUT);            // explici
 
+pinMode(6, INPUT_PULLUP);             // always-on button
+
+
   //waitForUser();
   delay(5000);  // give bootloader time to enumerate
   blinkCode(1); // 1 blink = setup start
@@ -232,9 +235,15 @@ void setup() {
 }
 
 void loop() {
+  
+  
+//  Serial.println(digitalRead(6));
+//  delay(100);
   // 1) Button handling / small pacing
   buttonInstance.tick();
   delay(10);
+
+
 
   // 2) Read degree shift first (potentiometer)
   sensorValueToDegree(degree_shift);
@@ -249,7 +258,7 @@ void loop() {
 
     // Compute heading once for this event, using the latest degree_shift
     lastHeading = compass.getHeading(degree_shift);
-    DBG_PRINTLN(lastHeading);
+//    DBG_PRINTLN(lastHeading);
     // Optional: print once per event
     uint8_t acc = compass.getAccuracy();
 /*  

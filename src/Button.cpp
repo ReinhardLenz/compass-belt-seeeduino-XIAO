@@ -3,7 +3,7 @@
 
 Button* Button::instance = nullptr;
 
-Button::Button(int pin, CompassBelt* compassBelt) : button(pin, true, false), compassBelt(compassBelt) {
+Button::Button(int pin, CompassBelt* compassBelt) : button(pin, true, true), compassBelt(compassBelt) {
     instance = this;
 }
 
@@ -11,8 +11,8 @@ void Button::setup() {
     button.attachDoubleClick(doubleclick);
     button.attachClick(singleclick);
     button.attachLongPressStop(longclick);
-    button.setDebounceMs(20);
-    button.setClickMs(400);
+    button.setDebounceMs(30);
+    button.setClickMs(700);
     button.setPressMs(2000);
 }
 
@@ -29,7 +29,7 @@ void Button::doubleclick() {
 void Button::singleclick() {
     instance->compassBelt->setNextVibrationInterval();
     Serial.println("Single click");
-
+   
 }
 
 void Button::longclick() {
